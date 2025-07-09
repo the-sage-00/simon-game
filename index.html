@@ -1,24 +1,38 @@
- <!DOCTYPE html>
- <html lang="en">
- <head>
+<!DOCTYPE html>
+<html lang="en">
+<head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-     <link rel="stylesheet" href="style.css" />
-    <title>groot</title>
- </head>
- <body>
-    <h1> simon Game</h1>
-    <h2> press any key to start </h2>
-    <div class="btn-container">
-        <div class="line-one">
-    <div class="btn red"  type="button">1</div>
-      <div class="btn yellow"  type="button">2</div>
-      </div>
-       <div class="line-two">
-        <div class="btn green"  type="button">3</div>
-          <div class="btn purple"   type="button">4</div>
-          </div>
-          </div>
-     <script src="app.js"></script>
- </body>
- </html>
+    <link rel="stylesheet" href="style.css" />
+    <title>Simon Game</title>
+    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@700&family=Roboto:wght@400;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <header>
+        <h1>Simon Game</h1>
+        <div class="scoreboard">
+            <span id="score">Score: 0</span>
+            <span id="high-score">High Score: 0</span>
+        </div>
+    </header>
+    <main>
+        <h2 id="game-status">Press any key or Start to begin</h2>
+        <div class="btn-container">
+            <div class="btn-grid">
+                <button class="btn red" aria-label="Red"></button>
+                <button class="btn yellow" aria-label="Yellow"></button>
+                <button class="btn green" aria-label="Green"></button>
+                <button class="btn purple" aria-label="Purple"></button>
+            </div>
+        </div>
+        <div class="controls">
+            <button id="start-btn">Start/Restart</button>
+            <button id="disco-btn">Disco Mode 🪩</button>
+        </div>
+    </main>
+    <footer>
+        <small>Built with ❤️ | <a href="#" tabindex="-1">@Rishikataria</a></small>
+    </footer>
+    <script src="app.js"></script>
+</body>
+</html>
